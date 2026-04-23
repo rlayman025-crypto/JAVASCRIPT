@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../javascript_book/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <style>
+        form {
+            border: 2px dotted red;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.507);
+
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="text-center">Notes des stagiaires</h1>
+    <!-- <div class="alert alert-primary d-none" role="alert">
+        cette id est reserver
+    </div> -->
+    <h5 class="text-success ms-5">nouvelle ligne</h5>
+    <form action="" class="form p-2 rounded m-auto " style="width:90%">
+        <div class="p-2 d-flex align-items-center gap-2">
+            <label class="form-label w-25" for="id">ID:</label>
+            <input class="form-control w-25" type="text" id="id" placeholder="0000000000" />
+            <button class="btn" id="lire" style="background-color: rgb(133, 255, 52);">Lire</button>
+        </div>
+        <div class="p-2 d-flex align-items-center gap-2">
+            <label class="form-label w-25" for="nom">Nom: </label>
+            <input class="form-control w-25" type="text" placeholder="your name ... " id="nom" />
+        </div>
+        <div class="p-2 d-flex align-items-center gap-2">
+            <label class="form-label w-25" for="group">Groupe:</label>
+            <select class="form-control w-25" name="group" id="group">
+                <option value="DD101">DD101</option>
+                <option value="DD102">DD102</option>
+                <option value="DD103">DD103</option>
+                <option value="DD104">DD104</option>
+            </select><br>
+        </div>
+        <div class="p-2 d-flex align-items-center gap-2">
+            <label class="form-label w-25" for="filiere">
+                Filiere :
+            </label>
+
+            <select class="form-control w-25"  id="filiere" name="filiere">
+                <option value="TDI">TDI</option>
+                <option value="TDM">TDM</option>
+                <option value="TRI">TRI</option>
+            </select><br>
+        </div>
+        <div class="p-2 d-flex align-items-center gap-2">
+
+            <label class="form-label w-25" for="module">
+                Module :
+            </label>
+            <select class="form-control w-25" id="module" name="module">
+                <option value="PHP">php</option>
+                <option value="JAVASCRIPT">javascript</option>
+                <option value="POO">POO</option>
+            </select><br>
+        </div>
+        <div class="p-2 d-flex align-items-center gap-2">
+            <label class="form-label w-25" for="note">Note :</label>
+            <input class="form-control mb-2 w-25" type="text" id="note" />
+        </div>
+        <button class="btn btn-warning" id="ajouter">Ajouter la note</button>
+        <button class="btn btn-primary" id="save">Enregistrer</button>
+    </form>
+    <h1 class="text-center p-5">list des notes</h1>
+    <table class="table table-bordered table-striped"  style="width: 90%; margin: 0 auto;" id="table">
+        <thead>
+            <tr>
+                <th id="tId">ID</th>
+                <th id="tNom">NOM</th>
+                <th id="tNote">NOTE</th>
+                <th id="tFill">FILIERE</th>
+                <th id="tMatiere">MATIERE</th>
+                <th id="tGroupe">GROUPE</th>
+                <th id="tDecision">DECISION</th>
+                <th id="tGestion">GESTION</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            
+        </tbody>
+    </table>
+    <button id="meilleur" style="margin-left: 75px; margin-top: 20px; padding: 10px; background-color: gold; border: none; border-radius: 10px; font-size: 1.2rem;">La meilleur Note</button>
+</body>
+<script src="tp.js"></script>
+
+</html>
