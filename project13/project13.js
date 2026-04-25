@@ -1,11 +1,12 @@
-const btn = document.querySelector(".sign");
+const btns = document.querySelectorAll(".sign");
 
-btn.addEventListener("click", function(e) {
-    e.currentTarget.classList.toggle("clicked")
-    if (e.currentTarget.innerContent == "+") {
-        e.currentTarget.innerContent = "-"
-    }
-    else {
-        e.currentTarget.innerContent = "+"
-    }
-})
+btns.forEach((btn) => {
+  btn.addEventListener("click", function (e) {
+    const answer = e.currentTarget.parentElement.nextElementSibling;
+
+    answer.classList.toggle("show");
+
+    e.currentTarget.textContent =
+      answer.classList.contains("show") ? "-" : "+";
+  });
+});

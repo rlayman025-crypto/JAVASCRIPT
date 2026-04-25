@@ -75,6 +75,7 @@
         }
         .content {
             width: 100%;
+            overflow: hidden;
         }
         p {
             margin-left: 20px;
@@ -87,6 +88,17 @@
             border: 1px black solid;
             border-radius: 5px;
             cursor: pointer;
+        }
+       .answer {
+            height: 0px;
+            transition: .3s;
+            background-color: pink;
+            border-radius: 10px;
+        }
+
+        .answer.show {
+            display: block;
+            height: 50px;
         }
     </style>
 </body>

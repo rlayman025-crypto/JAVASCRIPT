@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    margin-top: 15%;
+}
+* {
+    color: white;
+}
+
+.timer {
+    font-size: 4rem;
+    text-align: center;
+    margin-top: 50px;
+ 
+}
+.control {
+    text-align: center;
+    font-size: 2rem;
+}
+.control #play , .control #reset, .control #pause{
+    margin : 50px 20px;
+    cursor: pointer;
+}
+
+.container {
+    background-color: blue;
+    height: 250px;
+    width: 400px;
+    border-radius: 20px;
+    position: relative;
+}
+
+#play {
+    background-color: red;
+    width: 50px;
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    left: 80px
+}
+
+#reset {
+    background-color: green;
+    width: 50px;
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    right: 80px;
+}
+
+#pause {
+    background-color: yellow;
+    width: 50px;
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    left: 80px
+}
